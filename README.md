@@ -5,7 +5,6 @@
 I am a passionate Mobile Developer with over 5 years of experience building robust iOS and cross-platform applications. I have a proven track record of developing full-stack solutions, implementing modern architectures (MVVM, MVC), and delivering scalable systems. 
 
 ### 🚀 About Me
-- 🔭 I’m currently working as an **iOS Developer Intern at LogesTechs**, focusing on SwiftUI, UIKit, and MVVM architecture.
 - 💻 I recently architected **Parkli**, a full-stack smart parking management system using **Django, Flutter, Next.js, and Rust**.
 - 🚗 I also have unique experience managing an automotive shop where I developed a Kotlin-based Android OBD-II diagnostics app!
 - 📫 How to reach me: [ersan5599@gmail.com](mailto:ersan5599@gmail.com)
